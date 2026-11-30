@@ -1,0 +1,6 @@
+{
+  "appId": "com.worldedit.aracikutusu2",
+  "appName": "WorldEdit Araç Kutusu 2",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
